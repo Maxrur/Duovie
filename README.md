@@ -46,8 +46,6 @@ You need a Mac with Apple silicon (M1 or newer) and macOS 14 Sonoma or newer. Du
 
 ## Install on Windows
 
-**Beta:** this first Windows version is new and still being tested, so you may run into problems.
-
 You need 64-bit Windows 10 or 11. Duovie for Windows plays MP4, MKV, MOV, AVI and most other movie files.
 
 1. Right-click `Duovie-Windows.zip` and choose **Extract All**. Don't open Duovie from inside the ZIP.
