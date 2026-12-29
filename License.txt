@@ -9,7 +9,7 @@ modified, redistributed or sold without written permission from
 Masrur Ahmed.
 
 Programs by others that come with Duovie stay under their own licences:
-cloudflared (Mac and Windows), and FFmpeg, Microsoft .NET and Microsoft
+cloudflared and FFmpeg (Mac and Windows), and Microsoft .NET and Microsoft
 Edge WebView2 (Windows). See the Licenses folder in each download.
 
 Duovie is for watching movies you are allowed to watch and share. You are

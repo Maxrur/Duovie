@@ -37,7 +37,7 @@ A new link can take up to 15 minutes to go live, so open Duovie early. You get a
 
 ## Install on Mac
 
-You need a Mac with Apple silicon (M1 or newer) and macOS 14 Sonoma or newer. Duovie for Mac plays MP4, MOV and M4V files.
+You need a Mac with Apple silicon (M1 or newer) and macOS 14 Sonoma or newer. Duovie for Mac plays MP4, MKV, MOV, AVI and most other movie files.
 
 1. Open `Duovie.dmg` and drag **Duovie** into **Applications**.
 2. Open Duovie. macOS will warn you the first time, because the app isn't from the App Store.
