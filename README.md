@@ -7,7 +7,8 @@
 
 <p align="center">
   <a href="https://github.com/Maxrur/Duovie/releases/latest/download/Duovie.dmg"><b>Download for Mac</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/Maxrur/Duovie/releases/latest/download/Duovie-Windows.zip"><b>Download for Windows</b></a>
+  <a href="https://github.com/Maxrur/Duovie/releases/latest/download/Duovie-Windows.zip"><b>Download for Windows</b></a> &nbsp;·&nbsp;
+  <a href="https://masrurart.com/tool-duovie.html"><b>Website</b></a>
 </p>
 
 ![The same movie moment on a Mac and on a friend's phone](images/duovie-together.png)
