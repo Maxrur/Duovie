@@ -30,7 +30,7 @@
 2. Click **Copy link** and send it to your friend.
 3. When Duovie shows **Link is live**, your friend can open it, type a name and join.
 
-A new link can take a few minutes to go live, so open Duovie a little before movie time. You get a new link every time. Because it's brand new, some browsers show a warning before they open it. Tell your friend to expect it.
+A new link can take up to 15 minutes to go live, so open Duovie early. You get a new link every time. Because it's brand new, some browsers show a warning before they open it. Tell your friend to expect it.
 
 ![What your friend sees, on a computer and on a phone](images/duovie-friend.png)
 
