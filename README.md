@@ -3,7 +3,7 @@
 </p>
 
 <h1 align="center">Duovie</h1>
-<p align="center"><b>Movie night, even when you're far apart.</b><br>Open a movie on your Mac or Windows PC, send a link, and watch the same moment together.</p>
+<p align="center"><b>Movie night, even when you're far apart.</b><br>Open a movie or a YouTube video on your Mac or Windows PC, send a link, and watch the same moment together.</p>
 
 <p align="center">
   <a href="https://github.com/Maxrur/Duovie/releases/latest/download/Duovie.dmg"><b>Download for Mac</b></a> &nbsp;·&nbsp;
@@ -17,6 +17,7 @@
 
 - **One link.** Your friend opens it in any browser, on a phone or a computer. No app, no account, no movie file.
 - **Always in sync.** Play, pause and skip are shared. If someone's connection drops, the movie waits for them.
+- **YouTube together.** Paste a YouTube link and it plays for both of you, in YouTube's own player. On Mac now, on Windows soon.
 - **Chat beside the movie**, with replies, reactions and a random face for everyone.
 - **Jump to a moment.** Click the time on a message and everyone goes there.
 - **Subtitles** from the movie or from your own file, with timing you can fix.
@@ -27,7 +28,7 @@
 
 ## How it works
 
-1. Click **Open movie** and choose a movie on your computer.
+1. Click **Open movie** and choose a movie on your computer, or click **Online video** and paste a YouTube link.
 2. Click **Copy link** and send it to your friend.
 3. When Duovie shows **Link is live**, your friend can open it, type a name and join.
 
@@ -71,10 +72,12 @@ The movie travels from your computer to your friend, so your **upload** speed ma
 
 Your movie isn't uploaded to a video site. It plays from your computer through a Cloudflare link, and only people with the link can join. When you close Duovie, the link stops working.
 
+YouTube videos are different: each of you streams them straight from YouTube, in YouTube's own player, so YouTube's terms and privacy policy apply. Some videos can't be played outside YouTube, and live streams don't work. Duovie isn't made by or connected with YouTube.
+
 ## Licence
 
 Created by Masrur Ahmed. © 2026 Masrur Ahmed. All rights reserved. See [License.txt](License.txt).
 
-Duovie is for movies you're allowed to watch and share. It comes with programs by others, such as cloudflared (Mac and Windows) and FFmpeg (Windows), which stay under their own licences. Their licences and links to their source code are in the Licenses folder of each download.
+Duovie is for movies you're allowed to watch and share. It comes with programs by others, such as cloudflared and FFmpeg, which stay under their own licences. Their licences and links to their source code are in the Licenses folder of each download.
 
 The pictures show a sample film made for Duovie.
