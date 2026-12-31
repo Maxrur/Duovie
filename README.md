@@ -17,7 +17,7 @@
 
 - **One link.** Your friend opens it in any browser, on a phone or a computer. No app, no account, no movie file.
 - **Always in sync.** Play, pause and skip are shared. If someone's connection drops, the movie waits for them.
-- **YouTube together.** Paste a YouTube link and it plays for both of you, in YouTube's own player. On Mac now, on Windows soon.
+- **YouTube together.** Paste a YouTube link and it plays for both of you, in YouTube's own player.
 - **Chat beside the movie**, with replies, reactions and a random face for everyone.
 - **Jump to a moment.** Click the time on a message and everyone goes there.
 - **Subtitles** from the movie or from your own file, with timing you can fix.
